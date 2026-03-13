@@ -1,0 +1,17 @@
+zerops:
+  - setup: nodejs
+    build:
+      base: nodejs@24
+      buildCommands:
+        - npm i
+      deployFiles:
+        - .
+      cache:
+        - node_modules
+        - package-lock.json
+    run:
+      base: nodejs@24
+      ports:
+        - port: 3000
+          httpSupport: true
+      start: node index.js

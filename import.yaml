@@ -1,0 +1,7 @@
+project:
+  name: "autobumpr-v2"
+
+services:
+  - hostname: "autobumpr-v2"
+    type: "nodejs"
+    
